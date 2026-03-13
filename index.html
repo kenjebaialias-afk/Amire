@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Runic Gate</title>
+
+<style>
+
+body{
+background:#0a0a0a;
+color:#d4af37;
+font-family:serif;
+text-align:center;
+padding-top:120px;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+}
+
+input{
+padding:12px;
+font-size:18px;
+border:none;
+outline:none;
+width:70%;
+background:black;
+color:#d4af37;
+border-bottom:1px solid #d4af37;
+text-align:center;
+}
+
+button{
+padding:12px 25px;
+margin-top:20px;
+background:black;
+border:1px solid #d4af37;
+color:#d4af37;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#d4af37;
+color:black;
+}
+
+#main{
+display:none;
+}
+
+.rune{
+font-size:40px;
+letter-spacing:8px;
+margin-bottom:40px;
+}
+
+.payment{
+margin-top:40px;
+}
+
+.card{
+margin:10px;
+font-size:18px;
+}
+
+.riddle{
+display:none;
+margin-top:50px;
+font-size:22px;
+line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="login">
+
+<div class="rune">
+ᚱᚢᚾᛖ
+</div>
+
+<h2>ҚҰПИЯ СӨЗДІ ЕНГІЗ</h2>
+
+<input type="password" id="password" placeholder="••••••">
+
+<br>
+
+<button onclick="checkPassword()">КІРУ</button>
+
+<p id="error"></p>
+
+</div>
+
+<div id="main">
+
+<h1>КЕЛЕСІ КЕЗЕҢ</h1>
+
+<p>Құпия есік ашылды</p>
+
+<div class="payment">
+
+<h3>КЕЛЕСІ КЕЗЕҢ ҚҰНЫ</h3>
+<h2>200 ₸</h2>
+
+<div class="card">VISA</div>
+<div class="card">MASTERCARD</div>
+
+<button onclick="pay()">ТӨЛЕМ ЖАСАУ</button>
+
+</div>
+
+<div class="riddle" id="riddle">
+
+<h2>ЖҰМБАҚ</h2>
+
+<p>
+КЕЛЕСІ КЕЗЕҢГЕ ӨТУ СІЛТЕМЕСІ  
+АЛҒАШҚЫ СУРЕТ ӨЛШЕМІНДЕ  
+<br><br>
+FKFI JHLF
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+let pass=document.getElementById("password").value;
+
+if(pass==="БАЛКАДИША"){
+document.getElementById("login").style.display="none";
+document.getElementById("main").style.display="block";
+}else{
+document.getElementById("error").innerText="ҚҰПИЯ СӨЗ ҚАТЕ";
+}
+
+}
+
+function pay(){
+
+alert("Төлем қабылданды");
+
+document.getElementById("riddle").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
