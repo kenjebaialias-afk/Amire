@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Құпия кіру</title>
+</head>
+<body>
+
+<h2>Келесі кезеңге өту үшін PIN код енгіз</h2>
+
+<input type="password" id="pin" placeholder="PIN код">
+<button onclick="checkPin()">Кіру</button>
+
+<script>
+function checkPin() {
+  var pin = document.getElementById("pin").value;
+
+  if(pin == "1986"){
+    window.location.href = "stage2.html";
+  } else {
+    alert("Қате код");
+  }
+}
+</script>
+
+</body>
+</html>
